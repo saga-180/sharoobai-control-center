@@ -1,0 +1,211 @@
+
+==================================================
+1. SYSTEM
+==================================================
+Fri Nov 27 08:23:29 CST 2026
+Linux localhost 5.10.43 #1 SMP PREEMPT Thu Aug 20 18:02:46 CST 2026 aarch64 Android
+12
+31
+arm64-v8a
+PREFIX=[TERMUX_PREFIX]
+HOME=[ANDROID_APP_PATH]/com.termux/files/home
+PWD=[ANDROID_APP_PATH]/com.termux/files[HOME]/OpenCode-Project
+SHELL=[TERMUX_PREFIX]/bin/bash
+
+==================================================
+2. HARDWARE AND STORAGE
+==================================================
+Filesystem                  Size Used Avail Use% Mounted on
+/dev/block/by-name/userdata 226G 212G   14G  94% /data/user/0
+               total        used        free      shared  buff/cache   available
+Mem:           7.3Gi       6.1Gi       104Mi       104Mi       1.7Gi       1.2Gi
+Swap:          6.0Gi       4.9Gi       1.1Gi
+MemTotal:        7668596 kB
+MemAvailable:    1277480 kB
+SwapTotal:       6291452 kB
+SwapFree:        1199692 kB
+8
+321K	[ANDROID_APP_PATH]/com.termux/files[HOME]/OpenCode-Project
+
+==================================================
+3. RUNTIME VERSIONS
+==================================================
+Python 3.14.10
+Python 3.14.10
+v26.13.0
+12.2.1
+opencode v2.0.31
+[TERMUX_PREFIX]/bin/python
+[TERMUX_PREFIX]/bin/python3
+[TERMUX_PREFIX]/bin/node
+[TERMUX_PREFIX]/bin/npm
+[TERMUX_PREFIX]/bin/opencode
+[TERMUX_PREFIX]/bin/git
+[TERMUX_PREFIX]/bin/zip
+[TERMUX_PREFIX]/bin/curl
+
+==================================================
+4. PROJECT STRUCTURE
+==================================================
+groq-rotator/groq_rotator.py (12448 bytes)
+groq-rotator/keys.json.example (331 bytes)
+groq-rotator/README.txt (769 bytes)
+groq-rotator/__pycache__/groq_rotator.cpython-314.pyc (20299 bytes)
+sharoobai-control-center.zip (7558 bytes)
+control-center.py (23055 bytes)
+install.sh (842 bytes)
+README.txt (1383 bytes)
+control-center.py.backup.20261127-063014 (20709 bytes)
+control-center.py.backup.20261127-063312 (20709 bytes)
+.sharoobai/pids/rotator.pid (5 bytes)
+.sharoobai/opencode-web.log (43 bytes)
+.sharoobai/rotator-console.log (3390 bytes)
+control-center.py.backup-pairing-20261127-063958 (20709 bytes)
+__pycache__/control-center.cpython-314.pyc (38115 bytes)
+control-center.py.backup-refresh-20261127-064342 (22155 bytes)
+control-center.py.backup-dynamic-service-20261127-065038 (22589 bytes)
+control-center.py.backup-dynamic-20261127-065352 (22589 bytes)
+
+==================================================
+[SECTION REDACTED FOR PUBLIC SHARING]
+
+[SECTION REDACTED FOR PUBLIC SHARING]
+
+[SECTION REDACTED FOR PUBLIC SHARING]
+
+8. GROQ ROTATOR STATUS
+==================================================
+{"status": "ok", "configured_keys": 4, "available_keys": 4, "upstream": "groq"}
+
+==================================================
+[SECTION REDACTED FOR PUBLIC SHARING]
+
+10. PYTHON DEPENDENCIES
+==================================================
+Package                 Version
+----------------------- ------------
+about-time              4.2.1
+aiodns                  4.0.4
+aiohappyeyeballs        2.7.1
+aiohttp                 3.14.5
+aiohttp_socks           0.12.0
+aiosignal               1.4.0
+aliens-eye              2.7.0
+alive-progress          3.3.0
+anyio                   4.15.1
+arabic-reshaper         3.0.1
+argcomplete             3.7.2
+asgiref                 3.12.1
+asttokens               3.0.2
+attrs                   26.1.0
+beautifulsoup4          4.15.0
+blinker                 1.9.0
+brotli                  1.2.0
+bs4                     0.0.2
+build                   1.6.1
+CacheControl            0.14.4
+certifi                 2026.7.22
+cffi                    2.1.1
+charset-normalizer      3.5.2
+cleo                    2.1.0
+click                   8.1.8
+colorama                0.4.6
+crashtest               0.4.1
+cryptography            50.0.2
+curl_cffi               0.16.3
+distlib                 0.4.3
+dnspython               2.9.0
+docopt                  0.6.2
+dulwich                 1.2.17
+edge-tts                7.3.1
+executing               2.3.0
+ExifRead                3.5.1
+fastjsonschema          2.22.2
+filelock                4.0.10
+findpython              0.8.0
+Flask                   3.1.3
+frozenlist              1.8.0
+gdown                   6.5.1
+google-auth             2.62.1
+google-auth-oauthlib    1.5.0
+graphemeu               0.7.2
+gTTS                    2.5.4
+h11                     0.16.0
+hala-arab               0.4.0
+hbctool                 0.1.5
+holehe                  1.61
+html5lib                1.1
+httpcore                1.0.9
+httpx                   0.28.1
+idna                    3.20
+installer               1.0.1
+ipython                 9.17.1
+ipython_pygments_lexers 1.1.1
+itsdangerous            2.2.0
+jaraco.classes          3.4.0
+jaraco.context          6.1.2
+jaraco.functools        4.6.0
+jedi                    0.20.1
+Jinja2                  3.1.6
+jsonpickle              4.1.4
+keyring                 25.7.0
+lxml                    6.1.3
+maigret                 0.6.6
+markdown-it-py          4.2.0
+MarkupSafe              3.0.3
+matplotlib-inline       0.2.2
+mdurl                   0.1.2
+more-itertools          11.1.0
+msgpack                 1.2.3
+multidict               7.1.0
+networkx                2.8.8
+numpy                   2.5.4
+oauthlib                4.0.1
+outcome                 1.3.0.post0
+packaging               26.3
+pandas                  3.0.6
+parso                   0.8.7
+pbs-installer           2026.10.1
+pexpect                 4.9.0
+phonenumbers            9.0.41
+pillow                  12.3.0
+pip                     26.2.2
+pipx                    1.17.11
+pkginfo                 1.13
+platformdirs            4.12.3
+poetry                  2.5.1
+poetry-core             2.5.0
+prompt_toolkit          3.0.53
+propcache               0.5.4
+psutil                  7.2.2
+ptyprocess              0.7.0
+pure_eval               0.2.4
+pyaes                   1.6.1
+pyasn1                  0.6.4
+
+==================================================
+11. PROJECT CONFIG FILES
+==================================================
+
+==================================================
+12. GIT STATUS
+==================================================
+No Git metadata
+
+==================================================
+13. REQUIRED PATHS
+==================================================
+FOUND: [ANDROID_APP_PATH]/com.termux/files[HOME]/OpenCode-Project
+FOUND: [ANDROID_APP_PATH]/com.termux/files[HOME]/OpenCode-Project/control-center.py
+FOUND: [ANDROID_APP_PATH]/com.termux/files[HOME]/OpenCode-Project/groq-rotator/groq_rotator.py
+FOUND: [ANDROID_APP_PATH]/com.termux/files[HOME]/.config/opencode/opencode.json
+FOUND: [TERMUX_PREFIX]/bin/sharoobai
+
+==================================================
+AUDIT COMPLETE
+==================================================
+Report: [ANDROID_APP_PATH]/com.termux/files[HOME]/SHAROOB-AI-AUDIT/full-audit.txt
+ARCHIVE: [ANDROID_APP_PATH]/com.termux/files[HOME]/SHAROOB-AI-AUDIT/OpenCode-Project-safe.zip
+-rw-------. 1 u0_a429 u0_a429 80K Nov 27 08:23 [ANDROID_APP_PATH]/com.termux/files[HOME]/SHAROOB-AI-AUDIT/OpenCode-Project-safe.zip
+
+AUDIT FINISHED
