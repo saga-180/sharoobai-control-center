@@ -1,0 +1,37 @@
+SHAROOB AI - Deployment Review
+========================================
+
+[FILE] /data/data/com.termux/files/home/OpenCode-Project/control-center.py
+Exists: yes
+Size: 23055
+SHA256: c3c221ec7a50adf112098bd474be7e7ecb0e00b1e99b8b4554a79b0ef8282f6d
+
+[FILE] /data/data/com.termux/files/home/OpenCode-Project/groq-rotator/groq_rotator.py
+Exists: yes
+Size: 12448
+SHA256: 4afdf23405e24013c8b81ac43fefed50edf20549eaefdd022901551d450e1a43
+
+[FILE] /data/data/com.termux/files/home/OpenCode-Project/install.sh
+Exists: yes
+Size: 842
+SHA256: 8895de40ad5fdf05e42dac8849b5485d82fafc7dd64e613313e245b2007d888c
+
+[FILE] /data/data/com.termux/files/usr/bin/sharoobai
+Exists: yes
+Size: 77
+SHA256: b535e0b5fdbc5f403aa54961c4eeefa5a6b3516643cc88e1d351fd3f9d6fafe2
+
+[PRIVATE FILE STATUS] keys.json
+Exists: True
+Size: 479 bytes
+
+[PRIVATE FILE STATUS] state.json
+Exists: True
+Size: 3 bytes
+
+[RUNNING PROCESSES]
+19004 21339 python /data/data/com.termux/files/home/OpenCode-Project/control-center.py
+19185 19004 /data/data/com.termux/files/usr/bin/opencode --standalone
+19214 19185 /data/data/com.termux/files/usr/bin/opencode serve --stdio --port 0
+28926     1 /data/data/com.termux/files/usr/bin/opencode serve --service
+28975     1 /data/data/com.termux/files/usr/bin/python /data/data/com.termux/files/home/OpenCode-Project/groq-rotator/groq_rotator.py
