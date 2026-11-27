@@ -1,0 +1,20 @@
+{
+  "keys": [
+    {
+      "id": "groq-account-1",
+      "key": "PUT_GROQ_KEY_1_HERE"
+    },
+    {
+      "id": "groq-account-2",
+      "key": "PUT_GROQ_KEY_2_HERE"
+    },
+    {
+      "id": "groq-account-3",
+      "key": "PUT_GROQ_KEY_3_HERE"
+    },
+    {
+      "id": "groq-account-4",
+      "key": "PUT_GROQ_KEY_4_HERE"
+    }
+  ]
+}
