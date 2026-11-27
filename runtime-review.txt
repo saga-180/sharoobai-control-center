@@ -1,0 +1,92 @@
+SHAROOB AI - OpenCode Runtime Review
+==========================================
+
+[OpenCode Version]
+opencode v2.0.31
+
+[OpenCode Service Status]
+http://127.0.0.1:49374
+
+[OpenCode Config]
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "groq-rotator": {
+      "name": "Groq Rotator",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:28572/v1"
+      },
+      "models": {
+        "gpt-oss-20b": {
+          "name": "GPT OSS 20B",
+          "modelID": "openai/gpt-oss-20b",
+          "limit": {
+            "context": 131072,
+            "output": 65536
+          },
+          "releaseDate": "2026-11-27"
+        },
+        "gpt-oss-120b": {
+          "name": "GPT OSS 120B",
+          "modelID": "openai/gpt-oss-120b",
+          "limit": {
+            "context": 131072,
+            "output": 65536
+          },
+          "releaseDate": "2026-11-27"
+        },
+        "gpt-oss-safeguard-20b": {
+          "name": "GPT OSS Safeguard 20B",
+          "modelID": "openai/gpt-oss-safeguard-20b",
+          "limit": {
+            "context": 131072,
+            "output": 65536
+          },
+          "releaseDate": "2026-11-27"
+        },
+        "qwen3.8-27b": {
+          "name": "Qwen 3.8 27B",
+          "modelID": "qwen/qwen3.8-27b",
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          },
+          "releaseDate": "2026-11-27"
+        },
+        "allam-2-7b": {
+          "name": "ALLaM 2 7B Arabic",
+          "modelID": "allam-2-7b",
+          "limit": {
+            "context": 4096,
+            "output": 4096
+          },
+          "releaseDate": "2026-11-27"
+        },
+        "llama-prompt-guard-2-22m": {
+          "name": "Llama Prompt Guard 2 22M",
+          "modelID": "meta-llama/llama-prompt-guard-2-22m",
+          "limit": {
+            "context": 512,
+            "output": 512
+          },
+          "releaseDate": "2026-11-27"
+        },
+        "llama-prompt-guard-2-86m": {
+          "name": "Llama Prompt Guard 2 86M",
+          "modelID": "meta-llama/llama-prompt-guard-2-86m",
+          "limit": {
+            "context": 512,
+            "output": 512
+          },
+          "releaseDate": "2026-11-27"
+        }
+      }
+    }
+  }
+}
+
+[OpenCode Service Config]
+{
+  "password": "<REDACTED>"
+}
